@@ -1,4 +1,6 @@
-# ⚡ ABSOLUTE FUTURES TRADING BOT
+# ABSOLUTE FUTURES TRADING BOT
+
+**English** · [Русский](README.ru.md)
 
 <div align="center">
 
@@ -7,18 +9,21 @@
 ![License](https://img.shields.io/badge/license-MIT-orange)
 ![Futures](https://img.shields.io/badge/futures-5x-purple)
 
-## 🤖 Профессиональный фьючерсный торговый бот
+## Professional futures trading bot
 
-**LONG/SHORT | Плечо 5x | Трейлинг-стоп | Автопилот**
+**LONG/SHORT | 5x leverage | Trailing stop | Autopilot**
 
 </div>
 
 ---
 
-## 🚀 Быстрый старт
+## Quick start
 
 ```bash
 git clone https://github.com/Gruver87/absolute-futures-bot.git
 cd absolute-futures-bot
 pip install -r requirements.txt
 python FUTURES_TRADING_BOT.py
+```
+
+This archived page describes a futures bot. DUP Market Radar does not auto-trade futures.
